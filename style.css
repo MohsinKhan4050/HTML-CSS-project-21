@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #4e73df, #6f42c1);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 400px;
+}
+
+.card {
+    background-color: #eee;
+    border-radius: 7px;
+    padding: 20px;
+}
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill span {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.skill .progress {
+    background-color: #ccc;
+    width: 100%;
+    height: 8px;
+    border-radius: 7px
+}
+
+.progress-bar {
+    background-color: #4e73df;
+    border-radius: 7px;
+    position: relative;
+    height: 100%;
+    animation: progress 0.5s ease;
+}
+
+@keyframes progress {
+    0% {
+        opacity: 0;
+        width: 0;
+
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.progress-bar span {
+    position: absolute;
+    right: -18px;
+    bottom: 6px;
+    background-color: #4e73df;
+    padding: 3px 10px;
+    border-radius: 7px;
+    color: #fff;
+    font-size: 12px;
+}
+
+.progress-bar span::after {
+    content: "";
+    position: absolute;
+    border-color: #4e73df transparent transparent transparent;
+    border-style: solid;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+}
+
+.html {
+    width: 90%;
+}
+
+.css {
+    width: 70%;
+}
+
+.js {
+    width: 50%;
+}
+
+.node-js {
+    width: 30%;
+}
